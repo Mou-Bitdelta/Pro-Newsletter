@@ -1,1 +1,10 @@
-BitDelta Pro Week 49 | 30 November–4 December 2026. Approved newsletter with corrected footer and disclaimer sizing. newsletter.html: production HTML email. newsletter.amp.html: AMP4EMAIL (validation PASS). index.html: HTML browser copy. All image and font URLs use this GitHub folder. Eight unique market icons, the original linked gold futures-versus-CFDs post cover, and the new December market-insight artwork are included. Existing Pro header, VIP and platform visuals retained. AMP uses a system font fallback. Images and fonts included under assets/. No live email send is performed.
+BitDelta Pro Week 49 | Published HTML and AMP
+
+newsletter.html and index.html contain the production HTML email.
+newsletter.amp.html is the validated AMP4EMAIL document.
+Images and HTML fonts use GitHub-hosted assets in this folder.
+AMP uses the system font fallback.
+Market cards include explicit gutters and nested padding for email-client compatibility.
+Browser layout checks cover desktop and narrow 390px/320px previews; actual email-client rendering may vary.
+
+Repository: https://github.com/Mou-Bitdelta/Pro-Newsletter/tree/main/pro-newsletter-2026-12-04
