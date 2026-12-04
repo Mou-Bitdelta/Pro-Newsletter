@@ -1,0 +1,21 @@
+{
+  "subject": "BitDelta Pro Weekly | December Market Outlook",
+  "preheader": "Market moves, AI valuations, Fed expectations and the events to watch next.",
+  "folder": "pro-newsletter-2026-12-04",
+  "repository": "Mou-Bitdelta/Pro-Newsletter",
+  "assetBase": "https://raw.githubusercontent.com/Mou-Bitdelta/Pro-Newsletter/main/pro-newsletter-2026-12-04/assets/",
+  "figma": "https://www.figma.com/design/FkihikZaJ3kizqP1KgVyfu/Untitled?node-id=85-453",
+  "status": "Approved Week 49 publication",
+  "sourceDocument": "BitDelta Pro Newsletter Week - 49.docx",
+  "sourceDateRange": "30 November–4 December 2026",
+  "postLinkStatus": "Provided LinkedIn post",
+  "newIconAssetBase": "https://raw.githubusercontent.com/Mou-Bitdelta/Pro-Newsletter/main/pro-newsletter-2026-12-04/assets/",
+  "fontNote": "HTML uses Archivo where supported. AMP uses system font fallback because AMP for Email forbids custom font downloads.",
+  "ampPreview": "Browser-only static rendering of the AMP layout; newsletter.amp.html is the actual AMP4EMAIL document.",
+  "links": {
+    "home": "https://bitdelta.pro/",
+    "markets": "https://bitdelta.pro/",
+    "post": "https://www.linkedin.com/feed/update/urn:li:activity:7533152277595947009",
+    "platforms": "https://bitdelta.pro/platforms/"
+  }
+}
