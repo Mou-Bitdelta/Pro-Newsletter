@@ -1,0 +1,28 @@
+{
+  "htmlMobileWidths": [
+    320,
+    375,
+    390,
+    430
+  ],
+  "ampLayoutMobileWidths": [
+    320,
+    390
+  ],
+  "horizontalOverflow": false,
+  "clippedMarketText": false,
+  "brokenImages": 0,
+  "marketCardsPerMobileRow": 2,
+  "contactButtonHeightPx": 50,
+  "phoneTarget": "tel:+97147760444",
+  "emailTarget": "mailto:support@bitdelta.pro",
+  "fallbackDesktop": {
+    "font": "Arial",
+    "tdBoxSizing": "content-box",
+    "cardWidthsPx": 134,
+    "allThreeGapsPx": 8,
+    "textOverlap": false
+  },
+  "amp4emailValidation": "PASS",
+  "scope": "Browser responsive previews and email CSS fallback simulation; not physical-device email-client delivery testing"
+}

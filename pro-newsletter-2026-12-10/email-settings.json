@@ -1,0 +1,21 @@
+{
+  "subject": "BITDELTA PRO WEEKLY | WEEK 50 | 4–10 DECEMBER 2026",
+  "preheader": "Gold, Bitcoin and global indices respond to the Fed's latest move. Next week brings inflation data and key decisions from the BoE, ECB and BoJ.",
+  "folder": "pro-newsletter-2026-12-10",
+  "repository": "Mou-Bitdelta/Pro-Newsletter",
+  "assetBase": "https://raw.githubusercontent.com/Mou-Bitdelta/Pro-Newsletter/main/pro-newsletter-2026-12-10/assets/",
+  "figma": "https://www.figma.com/design/FkihikZaJ3kizqP1KgVyfu/Untitled?node-id=85-453",
+  "status": "Approved Week 50 publication",
+  "sourceDocument": "BITDELTA PRO WEEK 50.docx",
+  "sourceDateRange": "4–10 December 2026",
+  "postLinkStatus": "Provided LinkedIn post",
+  "newIconAssetBase": "https://raw.githubusercontent.com/Mou-Bitdelta/Pro-Newsletter/main/pro-newsletter-2026-12-10/assets/",
+  "fontNote": "HTML uses Archivo where supported. AMP uses system font fallback because AMP for Email forbids custom font downloads.",
+  "ampPreview": "Browser-only static rendering of the AMP layout; newsletter.amp.html is the actual AMP4EMAIL document.",
+  "links": {
+    "home": "https://bitdelta.pro/",
+    "markets": "https://bitdelta.pro/",
+    "post": "https://www.linkedin.com/feed/update/urn:li:activity:7535604822004334592",
+    "platforms": "https://bitdelta.pro/platforms/"
+  }
+}
