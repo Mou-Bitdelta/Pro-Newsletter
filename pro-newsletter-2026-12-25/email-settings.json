@@ -1,0 +1,22 @@
+{
+  "subject": "BitDelta Pro Weekly | Week 52: Markets Rebound as Bitcoin Moves Above $47K",
+  "preheader": "Bitcoin and US equities recover, gold steadies and central bank decisions reshape the outlook. Here's what traders should watch as 2026 draws to a close.",
+  "folder": "pro-newsletter-2026-12-25",
+  "repository": "Mou-Bitdelta/Pro-Newsletter",
+  "assetBase": "https://raw.githubusercontent.com/Mou-Bitdelta/Pro-Newsletter/main/pro-newsletter-2026-12-25/assets/",
+  "figma": "https://www.figma.com/design/FkihikZaJ3kizqP1KgVyfu/Untitled?node-id=85-453",
+  "status": "Approved Week 52 publication",
+  "sourceDocument": "BitDelta Pro Weekly - Week 52 (1).docx",
+  "sourceDateRange": "18–25 December 2026",
+  "postLinkStatus": "User-provided Week 52 LinkedIn post; original silver document cover",
+  "newIconAssetBase": "https://raw.githubusercontent.com/Mou-Bitdelta/Pro-Newsletter/main/pro-newsletter-2026-12-25/assets/",
+  "fontNote": "HTML uses Archivo where supported. AMP uses system font fallback because AMP for Email forbids custom font downloads.",
+  "ampPreview": "Browser-only static rendering of the AMP layout; newsletter.amp.html is the actual AMP4EMAIL document.",
+  "links": {
+    "home": "https://bitdelta.pro/",
+    "markets": "https://bitdelta.pro/",
+    "post": "https://www.linkedin.com/feed/update/urn:li:activity:7539614754772774912",
+    "platforms": "https://bitdelta.pro/platforms/"
+  },
+  "postImage": "Original LinkedIn slide 2, approved PDF v3"
+}
