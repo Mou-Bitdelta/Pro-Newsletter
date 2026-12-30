@@ -1,0 +1,312 @@
+{
+  "sourcePages": 12,
+  "date": "28 December 2026",
+  "dataThrough": "24 December 2026",
+  "sections": 18,
+  "charts": [
+    {
+      "name": "chart-01-rates",
+      "page": 3,
+      "box": [
+        42,
+        190,
+        553,
+        398
+      ]
+    },
+    {
+      "name": "chart-02-earnings",
+      "page": 3,
+      "box": [
+        42,
+        485,
+        553,
+        708
+      ]
+    },
+    {
+      "name": "chart-03-vix",
+      "page": 4,
+      "box": [
+        42,
+        164,
+        553,
+        355
+      ]
+    },
+    {
+      "name": "chart-04-refining",
+      "page": 4,
+      "box": [
+        42,
+        436,
+        553,
+        636
+      ]
+    },
+    {
+      "name": "chart-05-tankers",
+      "page": 5,
+      "box": [
+        42,
+        164,
+        553,
+        349
+      ]
+    },
+    {
+      "name": "chart-06-dollar",
+      "page": 5,
+      "box": [
+        42,
+        442,
+        553,
+        669
+      ]
+    },
+    {
+      "name": "chart-07-fed",
+      "page": 6,
+      "box": [
+        42,
+        164,
+        553,
+        356
+      ]
+    },
+    {
+      "name": "chart-08-cybersecurity",
+      "page": 6,
+      "box": [
+        42,
+        455,
+        553,
+        643
+      ]
+    },
+    {
+      "name": "call-01-ai-evidence",
+      "page": 8,
+      "box": [
+        86,
+        281,
+        553,
+        399
+      ]
+    },
+    {
+      "name": "call-03-crack-spreads",
+      "page": 9,
+      "box": [
+        86,
+        257,
+        553,
+        378
+      ]
+    },
+    {
+      "name": "call-04-software",
+      "page": 9,
+      "box": [
+        86,
+        633,
+        553,
+        731
+      ]
+    },
+    {
+      "name": "call-06-neocloud-deals",
+      "page": 10,
+      "box": [
+        86,
+        587,
+        553,
+        685
+      ]
+    },
+    {
+      "name": "call-07-gold-dollar",
+      "page": 11,
+      "box": [
+        42,
+        239,
+        553,
+        347
+      ]
+    },
+    {
+      "name": "call-dependencies",
+      "page": 11,
+      "box": [
+        42,
+        428,
+        553,
+        630
+      ]
+    }
+  ],
+  "sourceLinks": 60,
+  "status": "Approved for publication",
+  "copyPolicy": "Source PDF content plus user-provided Q4 landing-page section and approved Institutional footer",
+  "liveTextBlocks": [
+    "DATA TO 24 DECEMBER 2026",
+    "Money got expensive. Selection starts to pay.",
+    "2026 in eight charts, and seven calls for 2027.",
+    "S&P 500 earnings grew by about a third in 2026, yet the index rose 8.6% because the price paid for those earnings fell. Short-term yields rose faster than long-term ones, the dollar had its best year since 2022 and refining became the bottleneck in energy. The 2027 calls start from one idea: when capital is expensive, choosing the right companies matters more than holding the market.",
+    "Research · 28 December 2026. For information only; not investment advice.",
+    "2026 opened with war with Iran in late February and the closure of the Strait of Hormuz. Stocks bottomed on 30 March and reached a record on 6 October. They then fell 11.8% to 15 December as AI stocks sold off and the 10-year Treasury yield passed 5%, before recovering into Christmas. The Fed raised rates twice, to 4.00–4.25%, the ECB three times and the Bank of Japan three times. Through it all, S&P 500 earnings estimates for the year rose from 14.9% growth in January to 34.4%, and the forward P/E fell from about 22 to 16.6.",
+    "+8.6%",
+    "S&P 500, 2026 · 7,430.93 on 24 Dec; 5% below the 6 Oct record",
+    "+12.8%",
+    "Equal-weight S&P 500 · To 23 Dec; about 63% of members up",
+    "+34.4%",
+    "CY2026 earnings growth · FactSet estimate; 14.9% expected in January",
+    "16.6x",
+    "Forward P/E · From about 22x at the start of the year",
+    "4.81%",
+    "US 2-year Treasury · +134 bp; 10-year +80 bp to 4.98%",
+    "+7.9%",
+    "Dollar index · Best year since 2022; euro −8.8%",
+    "−15.5%",
+    "Gold · About $3,648; weakest year since 2013",
+    "+3,900%",
+    "Tanker freight ETF (BWET) · $19.26 to $770.45; best US ETF of 2026",
+    "IN BRIEF",
+    "01 Rates. Central banks tightened into an energy shock. Short-term yields rose more than long-term ones, and the US and German curves flattened as they rose.",
+    "02 Earnings. Growth ran above 25% in every quarter, well above the five-year average of 13.3%. Investors paid less for each dollar of it.",
+    "03 Sentiment. The VIX closed as low as 14.2 and as high as 35.9. CNN's Fear & Greed Index ranged from extreme fear to a high of 71 and never reached extreme greed.",
+    "04 Energy. Refining, not crude, became the bottleneck. Diesel margins set a monthly record in September, and tanker rates rose more than fifteenfold.",
+    "05 Dispersion. Cybersecurity leaders more than doubled while the equal-weight index beat the cap-weighted one. Returns depended more on which stocks were held than on owning the market.",
+    "THE YEAR IN EIGHT DATES",
+    "Late February",
+    "War with Iran begins; the Strait of Hormuz closes and tanker rates surge",
+    "30 March",
+    "S&P 500 bottoms for the year; Fear & Greed hit its 2026 low of 14 that month",
+    "September",
+    "Diesel crack sets a monthly record of $110.84",
+    "22 September",
+    "VIX closes at 14.21, its 2026 low; the Fed has resumed hiking",
+    "6 October",
+    "S&P 500 record; 10-year closed at a 2026 high of 5.31% a day earlier",
+    "20 November",
+    "VIX closes at 35.89 in the AI sell-off, its 2026 high",
+    "9 December",
+    "Fed hikes to 4.00–4.25%; projections show two more hikes in 2027",
+    "24 December",
+    "VIX 14.82, Fear & Greed 54; S&P 500 up 8.6% for the year",
+    "Levels as of the 24 December close unless stated. Sources: TheStreet, Forbes Japan, FactSet, The Motley Fool, Admiral Markets, Reuters via SBS, Kalkine, Fidelity.",
+    "Every point on the US curve rose, and the front end rose most. The 2-year gained 134 bp to 4.81% as the Fed hiked twice, while the 10-year gained 80 bp to 4.98%, after a closing high of 5.31% on 5 October, its highest since 2002. The gap between them narrowed from 71 bp to 17 bp. Germany followed the same pattern as the ECB hiked three times: the 2-year Schatz rose about 93 bp and the 10-year Bund 40 bp. A flat curve with yields near 5% is the backdrop for 2027: borrowing is expensive across maturities, so balance sheets matter.",
+    "The second quarter's 52% includes investment gains at Alphabet and Amazon; without them it was about 32%, still the highest since 2021. Analysts started the year expecting 14.9% growth for 2026 and now expect 34.4%. For 2027 they expect 16.5%. Prices did not keep pace with earnings. The forward P/E fell from about 22 to 16.6, so the entire gain in the index came from earnings while the multiple shrank. Higher discount rates, not weaker profits, set the price of US equities in 2026.",
+    "Sources: U.S. Treasury via Admiral Markets, Mariemont Capital and The Company Chronicle; Bloomberg (Bund yields, 25 Dec); FactSet Earnings Insight (May–Dec 2026); The Motley Fool (forward P/E).",
+    "The VIX closed at 31.05 on 27 March after the Iran war began, and CNN's Fear & Greed Index fell to 14. By 22 September the VIX was at 14.21, its low for the year. Then the AI sell-off arrived: a 69.7% jump in one day on 5 November and a close of 35.89 on 20 November, the highest since April 2025. Five weeks later the VIX was back at 14.82 and the Fear & Greed Index had moved from about 10 to 54. The index spent much of the year in fear and never reached extreme greed. Each spike in fear was large, and each one reversed within weeks.",
+    "Gulf refineries were damaged and Russia suspended diesel exports, so refining capacity, not crude, became scarce. The 3-2-1 spread, a refiner's margin for turning crude into petrol and diesel, rose from $29 before the war to a September average of $68.23, the highest monthly value since 2006. The diesel crack set a monthly record of $110.84. By the week to 18 December the spread was $26.30, below its pre-war level, and the diesel crack had halved to $55.84. Refiners keep less of each barrel, and drivers and freight companies pay less for fuel. That relief reaches consumers in 2027 if refinery restarts continue.",
+    "* October from five weekly averages. ** Week to 18 December. January and April not published. Sources: Cboe via CEO Economy, Alphio, Tradoshi; CNN Fear & Greed via Investing News, FearGreedTracker, Aktiencheck; EIA spot prices via Global Oil Shock; Eco3min (long-run average).",
+    "BWET holds futures on the cost of shipping crude from the Persian Gulf to China. Freight on that route rose from about $30,000 a day in January to more than $470,000. The fund was up 243% by early March and 5,157% at its peak gain on 8 October. It ended 24 December at $770.45, about 40 times its 2025 close. Rates kept rising even after the Strait reopened. Shipping went from about 3% of the delivered cost of a barrel of crude to about 27%. The move shows how much of 2026's energy shock was about logistics rather than oil supply, and how quickly freight reprices in both directions.",
+    "The dollar index fell to 95.77 on 27 January, its weakest since February 2022, then rose to 106.05 by 24 December, up 7.9% for the year. Its best year since 2022 came from expected Fed hikes and 10-year yields near 5%. The euro fell 8.8%, the pound 5.0% and the yen traded near 160 per dollar. The Korean won was the exception, up 7.8% against the dollar. For dollar-based investors, a strong dollar reduced returns on foreign assets. For companies earning abroad and borrowers in dollars, it raised costs. That is why the dollar's direction in 2027 matters for every asset priced in it.",
+    "Sources: Fidelity, ETF.com, Yahoo Finance, Amplify ETFs via ETF BFF (BWET); Poten & Partners via ETF.com (freight); Reuters via SBS, Seoul Economic Daily and Bloomingbit (DXY, EUR, GBP, KRW to 24 Dec); ECB reference rates (JPY, CAD to 16 Dec); Admiral Markets (January low).",
+    "Quantitative tightening ended on 1 December 2025, and reserve management purchases of Treasury bills began on 12 December. Over the year to 16 December 2026, total assets rose $193 billion to $6.75 trillion: bills rose $388 billion while mortgage bonds ran off by $184 billion. This was not easing. Bank reserves fell $14 billion to $2.92 trillion because the Treasury's cash account and currency in circulation absorbed the new money. The Fed raised rates and grew its balance sheet in the same year, swapping long mortgage bonds for short bills. Policy was tight on rates and neutral on liquidity.",
+    "Palo Alto Networks had its best year on record, up about 150%. Okta rose more than 160%, Fortinet about 125% and CrowdStrike about 107%, which in November agreed to buy Zscaler in a $43.9 billion all-stock deal. The rally followed a February sell-off on fears that AI laboratories would replace security vendors. Factoid: Google searches for “cybersecurity\" more than doubled from early January to a peak in the week of 3 May. In December, after the NSA told operators of national security systems to “immediately accelerate\" the move to post-quantum cryptography, searches for “post-quantum encryption\" rose 1,400%.",
+    "Stock returns to about 24 December; ETF returns to mid-December. Sources: Federal Reserve H.4.1 via Crowdfunded Wealth and MLQ; Pomegra, Stocktwits via NewsBreak, CrowdStrike (SEC filing), Paasa; Google Trends; Bitcoin.com and Cointribune (search data); TradingView (NSA).",
+    "Q4 2026: THE QUARTER THAT SHAPED WHAT'S NEXT.",
+    "Explore BitDelta Pro's latest institutional briefing, featuring key market developments, eight charts capturing the year's defining movements and seven strategic calls for 2027.",
+    "Get the insights shaping the next chapter of global markets.",
+    "2026 rewarded earnings and penalised duration, leverage and crowded positioning. The calls below follow from that: AI value moves to whoever controls the full stack, the cost of capital separates companies, cheaper fuel helps the consumer, and some of 2026's biggest moves, in gold, the dollar and cybersecurity, are unlikely to repeat in the same direction. Each call lists what would confirm it and what would break it.",
+    "1. AI goes vertical",
+    "What would confirm it",
+    "External TPU and Trainium sales grow; custom chips gain share of AI servers; Nvidia's models and cloud partnerships widen",
+    "What would break it",
+    "Custom-chip programmes slip and the laboratories return to buying mostly Nvidia",
+    "2. Cost of capital becomes the screen",
+    "What would confirm it",
+    "Yields stay near 5%; dispersion and default rates rise among weaker borrowers; the equal-weight index keeps up",
+    "What would break it",
+    "Early Fed cuts and tighter credit spreads restart a broad rally led by the weakest balance sheets",
+    "3. Cheaper fuel eases the consumer",
+    "What would confirm it",
+    "Crack spreads hold near $25–30; refinery runs recover as the IEA expects; pump prices fall",
+    "What would break it",
+    "The diesel shortfall the IEA sees for Q2 2027, or new attacks on Gulf refineries",
+    "4. Anthropic's moat narrows, so it pushes into software",
+    "What would confirm it",
+    "Open models take share of routine work; Anthropic launches more applications that compete with software vendors",
+    "What would break it",
+    "The frontier lead widens, or enterprises keep paying for established vendors",
+    "5. Cybersecurity: rewarded, now priced for it",
+    "What would confirm it",
+    "Multiples compress even as growth holds; AI laboratories expand their own security tools",
+    "What would break it",
+    "Growth keeps accelerating, as CrowdStrike's did in 2026, and justifies current multiples",
+    "6. Neoclouds consolidate",
+    "What would confirm it",
+    "Hyperscalers and the largest neoclouds buy powered sites; smaller operators struggle to finance builds",
+    "What would break it",
+    "Cheap financing returns, or shareholders block deals as Core Scientific's did in 2025",
+    "7. Gold and the dollar mean-revert",
+    "What would confirm it",
+    "Core inflation falls with energy prices; the Fed's path for 2027 flattens; real yields fall",
+    "What would break it",
+    "The Fed delivers the two hikes in its 2027 projections and the dollar keeps rising",
+    "THE COMMON THREAD",
+    "In 2026 the market priced risk through the discount rate. In 2027 the same pressure is likely to show up in individual balance sheets and business models, which favours selection over exposure to the whole market.",
+    "Analysis: BitDelta Pro. The calls are research views, not recommendations to buy, sell or hold any security.",
+    "Google and Amazon are integrating backwards into silicon. Google began selling TPUs to outside customers in 2026, including Anthropic, which committed to up to one million TPUs, and Meta. Google Cloud says its TPU business is more than twice the size of any rival hyperscaler's chip business. Amazon's custom-chip business passed a $25 billion annual revenue pace in July, and it plans to sell Trainium outside AWS from the second half of 2027. Custom ASIC shipments were projected to grow 44.6% in 2026, against 16.1% for merchant GPUs. Nvidia is integrating forward. It held $114 billion of equity investments plus $20 billion of commitments in October, signs cloud service agreements with neoclouds and is building the Nemotron family of open models. The view in Variant Take No. 6 still applies: open models are a hardware strategy. A strong open model makes Nvidia essential to everyone who runs or fine-tunes it, even as its largest customers build their own chips. That is a logical response to customer concentration, not a sign of desperation.",
+    "With the 10-year near 5% and the Fed's projections still showing two more hikes, refinancing is expensive for every borrower and very expensive for weak ones. Leveraged AI infrastructure already pays for it: high-yield notes in the sector priced at about 7.75%, and some neocloud debt costs 9–15%. Over-leveraged, low-quality companies face higher interest bills as old debt rolls over, while cash-rich companies can buy back stock or acquire rivals. 2026 already showed the pattern. Through 23 December the equal-weight index beat the cap-weighted one by about 5 points, the multiple compressed while earnings grew by a third, and returns within sectors varied widely. A market that rises with everything in it is unlikely to return while money is this expensive. In that setting, choosing companies with strong balance sheets and real cash flow is likely to matter more than adding market beta.",
+    "4.98%",
+    "10-year Treasury · 18 Dec; 2026 high 5.31%",
+    "4.00–4.25%",
+    "Fed funds · Two more hikes in 2027 projections",
+    "7.75–15%",
+    "Leveraged AI debt · High-yield notes to neocloud loans",
+    "+5 pts",
+    "Equal weight vs index · 12.8% vs 7.8% to 23 Dec",
+    "WATCH",
+    "Refinancing calendars, interest coverage below 2x, high-yield spreads and default rates.",
+    "RISK TO THE CALL",
+    "An early Fed pivot would lower the hurdle and lift the weakest balance sheets first.",
+    "Sources: Tom's Hardware; BigGo Finance (Kurian); RCR Tech (Amazon chip revenue and external sales); NVIDIA Form 10-Q (Oct 2026); Tech Insider (Nemotron); BitDelta Pro Variant Take No. 6; AM Compute (high-yield notes); BitDelta Pro, From Hashrate to Hyperscale (neocloud debt costs); TheStreet (breadth).",
+    "The 2026 squeeze came from refining, so relief comes from refining too. The IEA expects global refinery runs to rise by 3.1 million barrels a day in 2027 after falling 2.4 million in 2026, and net capacity additions of about 770,000 barrels a day. In Saudi Arabia, SATORP at Jubail is back at full capacity after about six months of repairs, and Nigeria's Dangote refinery reached full capacity in February. Lower diesel and petrol prices act like a tax cut. They reduce freight costs and help lower-income households most. The pace is uncertain: Gulf product exports were still about half of pre-war levels in November, the US has lost about 547,500 barrels a day of refining capacity since early 2025, and the IEA expects diesel to be in deficit again in the second quarter of 2027. Relief is likely, but not in a straight line.",
+    "WATCH",
+    "Weekly crack spreads, Gulf refinery restarts, US pump prices and the IEA's monthly reports.",
+    "RISK TO THE CALL",
+    "Renewed attacks on Gulf infrastructure or a cold winter that drains distillate stocks.",
+    "Anthropic listed in November at a valuation of about $1.5 trillion, priced on frontier leadership. That lead is under pressure from two sides: trusted open models from Nvidia and others are taking routine, high-volume work, and the hyperscalers that sell Anthropic its compute also build models of their own. The likely response is to sell more of the work itself rather than only the model. 2026 showed the pattern: each launch in the table below moved software stocks. On 30 November, CEO Dario Amodei wrote that the company is replacing as many third-party software tools as it can with software built in-house. In 2027 that pressure is likely to widen to more seat-based software categories, which is why the gap between sticky software and the rest is likely to keep growing.",
+    "WATCH",
+    "Anthropic's first results as a listed company, open-model share of enterprise usage and new product categories.",
+    "RISK TO THE CALL",
+    "A widening frontier lead would let Anthropic keep pricing power without moving into applications.",
+    "Sources: Crux Investor, Sigmadax, Futu News (IEA); ZeroHedge (SATORP); Energy News Beat; Global Oil Shock (EIA); Adipek, CNBC, Yahoo Finance, Wisevoter, OfficeChai (Anthropic); BitDelta Pro Q4 2026 Strategic Review.",
+    "Investors who held through the February sell-off, when the sector had its longest losing streak in more than a decade, ended the year with gains of 100% or more in the leaders. The demand case remains strong: AI-assisted attacks, the NSA's post-quantum mandate and Bank of America's estimate that the market could nearly double to $412 billion by 2030. CrowdStrike's annual recurring revenue growth accelerated to 27%. The price now reflects much of that. In late October CrowdStrike traded at about 51 times trailing sales against a ten-year median of about 26, and Palo Alto was 178% above its median. The laboratories are also building defences of their own: Anthropic launched Claude Code Security in February and gave its Mythos Preview model to selected defenders in April, and OpenAI has its Aardvark code-security tool. These are not replacements for security platforms yet, but they limit how much the market will pay for some categories, such as application scanning. Consolidation, led by the $43.9 billion CrowdStrike–Zscaler deal, favours the largest platforms.",
+    "~51x",
+    "CrowdStrike, price/sales · Late Oct; 10-year median ~26x",
+    "+178%",
+    "Palo Alto vs its median · Valuation premium, late Oct",
+    "27%",
+    "CrowdStrike ARR growth · Fifth quarter of acceleration",
+    "$412B",
+    "Market size, 2030 · BofA estimate; $209B in 2025",
+    "WATCH",
+    "Net new ARR against multiples, pricing on renewals and new security products from the laboratories.",
+    "RISK TO THE CALL",
+    "Growth keeps accelerating, and the multiples hold or expand.",
+    "Energised, grid-connected land is the scarce asset in AI, and many of the companies that own it are small, highly indebted and dependent on a few tenants. Buyers have cash, cheaper debt and a reason to own rather than rent. The first steps have come: CoreWeave, whose bid for Core Scientific failed in 2025, has since bought the NEST facility in New Jersey for $322 million, and Fluidstack bought out TeraWulf's stake at a shared site in July. The laboratories are signing long leases directly, such as Anthropic's $28 billion, 15-year lease of Riot Platforms' Corsicana site in October. Higher rates add pressure. Smaller operators that cannot finance their builds, as Nscale could not in December, are likely to become targets for hyperscalers and the largest neoclouds. As the BitDelta Pro neocloud report argues, the companies that own land and power and have strong tenants are positioned to pull away from the rest.",
+    "WATCH",
+    "Financing pauses, take-private bids for powered-shell landlords and direct leases signed by laboratories.",
+    "RISK TO THE CALL",
+    "Easy financing returns, or shareholders reject deals as Core Scientific's did.",
+    "Sources: Paasa (February sell-off); NewsBreak (Bank of America estimate); CrowdStrike Q3 FY27 results; I/O Fund (valuation multiples); Simply Wall St and IO Fund (laboratory security tools); SecurityWeek (CrowdStrike–Zscaler); Measured AI (NEST, Fluidstack); AM Compute (Riot lease); Intelligence Disrupt (Core Scientific vote).",
+    "Gold fell about 15.5% in 2026 to around $3,648, its weakest year since 2013, after a 2025 gain of more than 60%. The dollar index rose 7.9%. Both moves came from the same source: the Fed hiked into an energy shock and real yields rose. Those drivers are likely to reverse in 2027 as energy prices fall, refinery output and supply recover and inflation eases, which would lower real yields and narrow the US rate advantage. Demand underneath gold held up: central banks bought 675 tonnes in the first nine months of 2026 even as the price fell. A softer dollar would also help the currencies that weakened most, the euro and pound, and ease financing costs for dollar borrowers abroad. The timing risk is the Fed. Its December projections still show two hikes in 2027, and the reversal is likely only once core inflation confirms that the energy shock is fading.",
+    "WATCH",
+    "Core PCE, the 2-year Treasury yield, real yields and central bank gold buying.",
+    "RISK TO THE CALL",
+    "The Fed delivers both 2027 hikes and real yields keep rising.",
+    "WHAT WOULD CHANGE THE CALLS",
+    "Three variables decide most of 2027. Energy. A new disruption in the Gulf would keep inflation high, the Fed hiking and the dollar strong. The Fed. Two more hikes would make the screen in call 2 harsher and delay call 7. An early pivot would lift lower-quality assets first. AI demand. A slowdown in laboratory revenue would speed up consolidation and hit the most leveraged operators hardest.",
+    "Sources: Kalkine, NewsBytes (gold); Reuters via Coinpaper and Traders Union (central bank buying); Reuters via SBS (dollar); Mariemont Capital (Fed projections). Analysis: BitDelta Pro.",
+    "Next issue in the first week of 2027.",
+    "IMPORTANT INFORMATION",
+    "Research · BitDelta Pro",
+    "BitDelta Securities Financial Services LLC, regulated by the Capital Market Authority under Category 5 (Introduction Only), acts solely as an introducer and does not provide trading, execution, dealing, advisory, portfolio management services. All trading, execution, and investment-related services are provided by BitDelta Limited, regulated by the FSC Mauritius, a licensed Investment Dealer excluding underwriting.",
+    "All trading and investments involve risk. The value of investments may fluctuate, and you may receive less than your initial investment."
+  ],
+  "approvedPdf": "BitDelta-Institutional-Year-End-2026-Review-v2.pdf"
+}
