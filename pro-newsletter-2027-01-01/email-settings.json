@@ -1,0 +1,23 @@
+{
+  "subject": "BitDelta Pro Weekly | Week 53: Dollar Strength Keeps Markets on Edge",
+  "preheader": "Gold recovers from a four-week low as the dollar strengthens. US equities retreat, Bitcoin holds near $48,000 and markets await the Fed's latest policy signals.",
+  "folder": "pro-newsletter-2027-01-01",
+  "repository": "Mou-Bitdelta/Pro-Newsletter",
+  "assetBase": "https://raw.githubusercontent.com/Mou-Bitdelta/Pro-Newsletter/main/pro-newsletter-2027-01-01/assets/",
+  "figma": "https://www.figma.com/design/FkihikZaJ3kizqP1KgVyfu/Untitled?node-id=85-453",
+  "status": "Approved Week 53 publication",
+  "sourceDocument": "BitDelta Pro Newsletter - Week 53 (1).docx",
+  "sourceDateRange": "25 December 2026–1 January 2027",
+  "postLinkStatus": "provided",
+  "newIconAssetBase": "https://raw.githubusercontent.com/Mou-Bitdelta/Pro-Newsletter/main/pro-newsletter-2027-01-01/assets/",
+  "fontNote": "HTML uses Archivo where supported. AMP uses system font fallback because AMP for Email forbids custom font downloads.",
+  "ampPreview": "Browser-only static rendering of the AMP layout; newsletter.amp.html is the actual AMP4EMAIL document.",
+  "links": {
+    "home": "https://bitdelta.pro/",
+    "markets": "https://bitdelta.pro/",
+    "post": "https://www.linkedin.com/feed/update/urn:li:activity:7543601397175468032",
+    "platforms": "https://bitdelta.pro/platforms/",
+    "report": "https://campaigns.bitdelta.pro/returnoncapital"
+  },
+  "postImage": "Original LinkedIn January Hike Debate cover"
+}

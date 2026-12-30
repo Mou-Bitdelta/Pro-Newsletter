@@ -1,0 +1,14 @@
+{
+  "sourceParagraphsChecked": 47,
+  "quotesChecked": 8,
+  "periodLabels": "DAILY",
+  "calendarEvents": 7,
+  "desktopRowsAligned": true,
+  "mobile320Overflow": false,
+  "weeklyPost": "provided",
+  "amp": {
+    "status": "PASS",
+    "errors": []
+  },
+  "published": false
+}
